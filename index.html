@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HEXAGON · a modular MIDI environment</title>
-<meta name="description" content="Build music from hexagons: sequencers, arpeggiators, synths and effects joined with cables. A macOS app and VST3 plugin, fully controllable via MCP. Open source soon.">
+<title>HEXAGON · make music by joining blocks</title>
+<meta name="description" content="Make music by joining small blocks called hexagons: beats, bass lines, chords and sounds, connected with cables. A Mac app that also works inside your music software. Open source soon.">
 <meta name="theme-color" content="#160c36">
-<meta property="og:title" content="HEXAGON · a modular MIDI environment">
-<meta property="og:description" content="Build music from hexagons joined with cables. Fully controllable via MCP. Open source soon.">
+<meta property="og:title" content="HEXAGON · make music by joining blocks">
+<meta property="og:description" content="Make music by joining small blocks, and learn how songs work as you build. Open source soon.">
 <meta property="og:type" content="website">
 <link rel="icon" href="img/icon.png">
 <link rel="stylesheet" href="style.css">
@@ -33,46 +33,44 @@
 <section class="hero">
   <div class="wrap">
     <h1>Build music from <span>hexagons</span></h1>
-    <p class="lead">A modular MIDI environment for musicians. Put sequencers, chords, arpeggiators, synths and effects on an endless grid, join them with cables, and play it through your hardware, your DAW or the built-in sound.</p>
-    <p class="mcpline"><a href="mcp.html">Fully controllable via MCP: ask an AI agent to build and play the patch with you.</a></p>
-    <p class="note">macOS on Apple Silicon · standalone app and VST3 · early software</p>
+    <p class="lead">Make music by joining small blocks. Each hexagon does one job: a beat, a bass line, chords, a sound. Connect them with cables and hear your song come together.</p>
     <img class="shot" src="img/patch.webp" width="1920" height="1200" alt="The HEXAGON canvas: drum, bass, chord and melody modules on a grid, cabled into a speaker output.">
   </div>
 </section>
 
 <section id="features" class="wrap">
   <h2>Learn by building, like Lego</h2>
-  <p class="intro">Every module is one small brick that does one job. Snap a few together, hear what changes, and you learn how music works by building it.</p>
+  <p class="intro">Snap a few bricks together, hear what changes, and you learn how music works by building it.</p>
   <div class="row">
     <div>
-      <h3>Patch it</h3>
-      <p>Each module does one job. Draw a cable and notes flow along it. Change a knob while it plays, group modules, and undo anything.</p>
-      <p>MIDI tools for scales, strums, swing, Euclidean rhythms, Markov chains, the Game of Life and more.</p>
-      <p><a href="modules.html">See all the modules by category</a></p>
+      <h3>Connect it</h3>
+      <p>Draw a cable from one hexagon to the next and the notes follow it. Turn a knob while the music plays and hear the change at once. Anything you do can be undone.</p>
+      <p>Some blocks keep you in key, strum chords or add swing. Others make up rhythms and melodies for you.</p>
+      <p><a href="modules.html">See every block and what it does</a></p>
     </div>
     <img class="shot" loading="lazy" src="img/drums.webp" width="1920" height="1200" alt="A drum pattern window with kick, snare, hat and clap lanes over the patch.">
   </div>
   <div class="row flip">
     <div>
-      <h3>Sequence it</h3>
-      <p>Step sequencers and drum patterns with chance, ratchet, velocity and parameter locks per step. A piano roll, eight patterns per module, sections and a song chain to arrange them.</p>
-      <p>MIDI files go in and out.</p>
+      <h3>Write it</h3>
+      <p>Click steps on a grid to write a beat or a melody. Make a step louder, repeat it quickly, or let it play only now and then.</p>
+      <p>Keep several versions of a part, then put them in order, such as verse, chorus and ending, to make a whole song. You can open MIDI files and save your own.</p>
     </div>
     <img class="shot" loading="lazy" src="img/sequencer.webp" width="1920" height="1200" alt="A step sequencer window with coloured steps, gate and rate controls.">
   </div>
   <div class="row">
     <div>
       <h3>Hear it</h3>
-      <p>A polyphonic synth with wavetables, unison and two oscillators, a sampler, delay, reverb, filters, a looper and granular effects.</p>
-      <p>Host your own VST3 and Audio Unit plug-ins, then export the song or its stems as WAV.</p>
+      <p>A built-in synthesizer and a sample player make the sound. Effects such as echo and reverb give it space.</p>
+      <p>You can also use the instruments and effects you already own (VST3 and Audio Unit plug-ins), and save the finished song as a sound file, whole or one part at a time.</p>
     </div>
     <img class="shot" loading="lazy" src="img/synth.webp" width="1920" height="1200" alt="The built-in synth window with waveform buttons and envelope and oscillator knobs.">
   </div>
 
   <ul class="cards">
-    <li><h3>Your hardware</h3><p>Choose MIDI inputs and outputs by name, follow an external clock, learn CCs, and use the on-screen piano when there is no keyboard around.</p></li>
-    <li><h3>Perform</h3><p>Launch sections on the bar, crossfade between two scenes, mute lanes and map macros to your controller.</p></li>
-    <li><h3>Headless too</h3><p>A command line tool validates, renders and compares patches without opening a window.</p></li>
+    <li><h3>Your instruments</h3><p>Plug in a keyboard, drum pads or a hardware synth and pick it by name. It keeps time with your other gear. No keyboard around? Play the piano on screen.</p></li>
+    <li><h3>Play it live</h3><p>Start the next part of the song right on the beat, fade between two sets of knob settings, silence a part, and put the controls you use most on your own controller.</p></li>
+    <li><h3>Without the window</h3><p>A typed command can check a song file, turn it into sound and compare two versions, with no window open.</p></li>
   </ul>
 </section>
 
@@ -80,7 +78,7 @@
   <div class="wrap split">
     <div>
       <h2>Learn by building songs</h2>
-      <p>The Help menu has guided songs that you build one level at a time: techno, ambient, drum and bass, reggaeton, lo-fi, drone and more, plus lessons on bass lines, grooves, chords and mixing.</p>
+      <p>The Help menu has songs you build one level at a time, in styles such as techno, ambient, drum and bass, reggaeton, lo-fi and drone. Short lessons cover bass lines, grooves, chords and mixing.</p>
       <p>Stuck on a step? <em>Do it for me</em> shows you how.</p>
       <p><a href="learn.html">See how learning works</a></p>
     </div>
