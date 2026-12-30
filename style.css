@@ -100,13 +100,8 @@ figure { margin:20px 0 0; } figcaption { color:var(--dim); font-size:.85rem; mar
   .tools, .outro { padding-left:0; margin-left:0; } .bot figure { margin-left:0; width:min(300px, 100%); }
 }
 
-/* ---- faded module hexagons behind everything, added by hexes.js ---- */
-html { background:var(--bg); }
-body { background:transparent; }
 .hero { background:radial-gradient(ellipse at 50% 0%, #4a2a86cc 0%, transparent 70%); }
 .learn { background:#0c0426b3; }
-.floater { position:fixed; z-index:-1; height:auto; opacity:.11; pointer-events:none; user-select:none; }
-@media (max-width: 700px) { .floater { opacity:.07; } }
 /* ---- Learn page: the bricks added at each level ---- */
 .bricks { list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; justify-content:flex-end; gap:8px; }
 .bricks li { display:flex; flex-direction:column; align-items:center; gap:2px; font-size:.68rem; color:var(--dim); min-width:52px; }
