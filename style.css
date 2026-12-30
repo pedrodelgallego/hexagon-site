@@ -107,3 +107,9 @@ body { background:transparent; }
 .learn { background:#0c0426b3; }
 .floater { position:fixed; top:0; z-index:-1; height:auto; opacity:.11; pointer-events:none; user-select:none; will-change:transform; }
 @media (max-width: 700px) { .floater { opacity:.07; } }
+/* ---- Learn page: the bricks added at each level ---- */
+.bricks { list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; justify-content:flex-end; gap:8px; }
+.bricks li { display:flex; flex-direction:column; align-items:center; gap:2px; font-size:.68rem; color:var(--dim); min-width:52px; }
+.bricks svg { width:42px; height:42px; } .bricks polygon { fill:hsl(var(--hue) 60% 14%); stroke:hsl(var(--hue) 85% 60%); stroke-width:4; stroke-linejoin:round; }
+.journey section:not(.hero) { padding-block:28px 0; } .journey section:not(.hero) h2 { font-size:1.4rem; margin-bottom:16px; } .journey section:last-child { padding-bottom:40px; }
+@media (max-width: 700px) { .bricks { justify-content:flex-start; } }
