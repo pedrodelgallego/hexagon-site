@@ -108,3 +108,5 @@ body::before { background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http
 body::after { background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2756%27%20height%3D%2797%27%3E%3Cpath%20d%3D%27M28%200V16L56%2032V65L28%2081V97M28%2016L0%2032V65L28%2081%27%20fill%3D%27none%27%20stroke%3D%27%236fe9ff%27%20stroke-opacity%3D%27.06%27/%3E%3C/svg%3E"); background-size:224px 388px; transform:translate3d(0, calc(mod(var(--scroll, 0) * -0.3px, 388px)), 0); }
 .hero { background:radial-gradient(ellipse at 50% 0%, #4a2a86cc 0%, transparent 70%); }
 .learn { background:#0c0426b3; }
+.floater { position:fixed; top:0; z-index:-1; height:auto; opacity:.11; pointer-events:none; user-select:none; will-change:transform; }
+@media (max-width: 700px) { .floater { opacity:.07; } }
